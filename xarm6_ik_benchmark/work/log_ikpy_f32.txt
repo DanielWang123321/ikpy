@@ -1,0 +1,9 @@
+[ikpy_f32] chain setup=0.001s, jax_cache AOT init=0.850s, n_chain_joints=7
+[ikpy_f32] ikpy_scipy @ near_0p15: ret=300/300 t_p50=1.554ms t_max=3.7ms
+[ikpy_f32] ikpy_scipy @ medium_0p6: ret=200/200 t_p50=2.042ms t_max=5.0ms
+[ikpy_f32] ikpy_scipy @ cold_home: ret=300/300 t_p50=4.019ms t_max=32.1ms
+[ikpy_f32] ikpy_scipy @ near_limits: ret=150/150 t_p50=4.688ms t_max=94.2ms
+[ikpy_f32] ikpy_scipy @ out_of_reach: ret=80/80 t_p50=5.096ms t_max=12.8ms
+[ikpy_f32] ikpy_scipy @ singular_near: ret=120/120 t_p50=1.950ms t_max=5.4ms
+[ikpy_f32] ikpy_scipy @ default_zero(cold_home): ret=150/150 t_p50=4.283ms
+[ikpy_f32] saved /workspace/xarm6_ik_benchmark/work/raw_ikpy_f32.npz (28 arrays)

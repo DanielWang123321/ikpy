@@ -1,0 +1,41 @@
+{
+  "label": "ikpy_f32",
+  "methods": [
+    "ikpy_scipy"
+  ],
+  "init_times_s": {
+    "ikpy_scipy": {
+      "first_ik_call_s_incl_compile": 0.003808992000017497
+    }
+  },
+  "notes": {
+    "ikpy_scipy": "backend=numpy（ikpy 5.0 公开 inverse_kinematics_frame，orientation_mode='all'），warn 统计 IKConvergenceWarning 次数"
+  },
+  "env_threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "JAX_PLATFORMS": "cpu",
+    "JAX_ENABLE_X64": "0"
+  },
+  "model_setup_s": 0.0008947759999955451,
+  "jax_cache_aot_init_s": 0.8497626849999733,
+  "versions": {
+    "python": "3.12.15",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "jax": "0.12.2",
+    "ikpy": "5.0.0",
+    "jax_enable_x64": false,
+    "chain_len": 7,
+    "active_mask": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  }
+}

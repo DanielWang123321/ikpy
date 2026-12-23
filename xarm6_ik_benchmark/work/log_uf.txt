@@ -2,3 +2,23 @@
 [ufactory_pure_numpy] uf_single @ near_0p15: ret=299/300 t_p50=1.553ms t_max=34.5ms
 [ufactory_pure_numpy] uf_single @ medium_0p6: ret=192/200 t_p50=2.684ms t_max=35.3ms
 [ufactory_pure_numpy] uf_single @ cold_home: ret=270/300 t_p50=9.715ms t_max=48.4ms
+[ufactory_pure_numpy] uf_single @ near_limits: ret=62/150 t_p50=32.949ms t_max=56.2ms
+[ufactory_pure_numpy] uf_single @ out_of_reach: ret=0/80 t_p50=33.897ms t_max=52.1ms
+[ufactory_pure_numpy] uf_single @ singular_near: ret=85/120 t_p50=3.193ms t_max=39.4ms
+[ufactory_pure_numpy] uf_single @ default_zero(cold_home): ret=123/150 t_p50=10.609ms
+[ufactory_pure_numpy] saved /workspace/xarm6_ik_benchmark/work/raw_ufactory_pure.npz (28 arrays)
+[ufactory_pure_numpy] uf_sdk @ near_0p15: ret=300/300 t_p50=1.562ms t_max=39.1ms
+[ufactory_pure_numpy] uf_sdk @ medium_0p6: ret=200/200 t_p50=2.710ms t_max=113.4ms
+[ufactory_pure_numpy] uf_sdk @ cold_home: ret=289/300 t_p50=9.704ms t_max=140.8ms
+[ufactory_pure_numpy] uf_sdk @ near_limits: ret=140/150 t_p50=38.579ms t_max=139.8ms
+[ufactory_pure_numpy] uf_sdk @ out_of_reach: ret=0/80 t_p50=135.014ms t_max=144.9ms
+[ufactory_pure_numpy] uf_sdk @ singular_near: ret=103/120 t_p50=3.333ms t_max=140.9ms
+[ufactory_pure_numpy] uf_sdk @ default_zero(cold_home): ret=145/150 t_p50=10.600ms
+[ufactory_pure_numpy] saved /workspace/xarm6_ik_benchmark/work/raw_ufactory_pure.npz (56 arrays)
+[ufactory_pure_numpy] traj uf_single: fail_steps=9/(3*150) warn_steps=9 t_p50=1.024ms
+[ufactory_pure_numpy] traj uf_sdk: fail_steps=9/(3*150) warn_steps=0 t_p50=1.065ms
+[ufactory_pure_numpy] traj uf_approx: fail_steps=0/(3*150) warn_steps=122 t_p50=1.273ms
+[ufactory_pure_numpy] saved /workspace/xarm6_ik_benchmark/work/raw_ufactory_pure.npz (71 arrays)
+[uf_pure] multistart 120x10 done
+[ufactory_pure_numpy] saved /workspace/xarm6_ik_benchmark/work/raw_ufactory_pure.npz (74 arrays)
+[ufactory_pure_numpy] saved /workspace/xarm6_ik_benchmark/work/raw_ufactory_pure.npz (76 arrays)
