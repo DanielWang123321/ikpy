@@ -7,3 +7,28 @@
 [ikpy_f32] ikpy_scipy @ singular_near: ret=120/120 t_p50=1.950ms t_max=5.4ms
 [ikpy_f32] ikpy_scipy @ default_zero(cold_home): ret=150/150 t_p50=4.283ms
 [ikpy_f32] saved /workspace/xarm6_ik_benchmark/work/raw_ikpy_f32.npz (28 arrays)
+[ikpy_f32] ikpy_jax_f32 @ near_0p15: ret=300/300 t_p50=1.407ms t_max=2.4ms
+[ikpy_f32] ikpy_jax_f32 @ medium_0p6: ret=200/200 t_p50=1.437ms t_max=3.8ms
+[ikpy_f32] ikpy_jax_f32 @ cold_home: ret=300/300 t_p50=1.535ms t_max=2.5ms
+[ikpy_f32] ikpy_jax_f32 @ near_limits: ret=150/150 t_p50=1.609ms t_max=5.8ms
+[ikpy_f32] ikpy_jax_f32 @ out_of_reach: ret=80/80 t_p50=1.602ms t_max=2.5ms
+[ikpy_f32] ikpy_jax_f32 @ singular_near: ret=120/120 t_p50=1.437ms t_max=2.7ms
+[ikpy_f32] ikpy_jax_f32 @ default_zero(cold_home): ret=150/150 t_p50=1.540ms
+[ikpy_f32] saved /workspace/xarm6_ik_benchmark/work/raw_ikpy_f32.npz (56 arrays)
+[ikpy_f32] traj ikpy_scipy: fail_steps=0/(3*150) warn_steps=0 t_p50=1.232ms
+[ikpy_f32] saved /workspace/xarm6_ik_benchmark/work/raw_ikpy_f32.npz (61 arrays)
+[ikpy_f32] traj ikpy_scipy: fail_steps=0/(3*150) warn_steps=0 t_p50=1.863ms
+[ikpy_f32] saved /workspace/xarm6_ik_benchmark/work/raw_ikpy_f32.npz (61 arrays)
+[ikpy_f32] traj ikpy_jax_f32: fail_steps=0/(3*150) warn_steps=0 t_p50=2.298ms
+[ikpy_f32] saved /workspace/xarm6_ik_benchmark/work/raw_ikpy_f32.npz (66 arrays)
+[ikpy_f32] traj ikpy_jax_f32: fail_steps=0/(3*150) warn_steps=0 t_p50=1.391ms
+[ikpy_f32] saved /workspace/xarm6_ik_benchmark/work/raw_ikpy_f32.npz (66 arrays)
+[ikpy_f32] saved /workspace/xarm6_ik_benchmark/work/raw_ikpy_f32.npz (70 arrays)
+[ikpy_f32] multistart ikpy_ms10_numpy done
+[ikpy_f32] saved /workspace/xarm6_ik_benchmark/work/raw_ikpy_f32.npz (74 arrays)
+[ikpy_f32] multistart ikpy_ms10_jax_f32 done
+[ikpy_f32] saved /workspace/xarm6_ik_benchmark/work/raw_ikpy_f32.npz (77 arrays)
+[ikpy_f32] branch enum ikpy_branch20_scipy done
+[ikpy_f32] saved /workspace/xarm6_ik_benchmark/work/raw_ikpy_f32.npz (80 arrays)
+[ikpy_f32] branch enum ikpy_branch20_jax_f32 done
+[ikpy_f32] saved /workspace/xarm6_ik_benchmark/work/raw_ikpy_f32.npz (80 arrays)

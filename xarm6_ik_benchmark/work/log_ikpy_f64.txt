@@ -1,0 +1,13 @@
+[ikpy_f64] chain setup=0.001s, jax_cache AOT init=0.550s, n_chain_joints=7
+[ikpy_f64] ikpy_jax_f64 @ near_0p15: ret=300/300 t_p50=2.517ms t_max=3.5ms
+[ikpy_f64] ikpy_jax_f64 @ medium_0p6: ret=200/200 t_p50=1.403ms t_max=2.4ms
+[ikpy_f64] ikpy_jax_f64 @ cold_home: ret=300/300 t_p50=1.519ms t_max=3.8ms
+[ikpy_f64] ikpy_jax_f64 @ near_limits: ret=150/150 t_p50=1.539ms t_max=3.4ms
+[ikpy_f64] ikpy_jax_f64 @ out_of_reach: ret=80/80 t_p50=1.730ms t_max=2.6ms
+[ikpy_f64] ikpy_jax_f64 @ singular_near: ret=120/120 t_p50=1.459ms t_max=3.3ms
+[ikpy_f64] ikpy_jax_f64 @ default_zero(cold_home): ret=150/150 t_p50=2.816ms
+[ikpy_f64] saved /workspace/xarm6_ik_benchmark/work/raw_ikpy_f64.npz (28 arrays)
+[ikpy_f64] traj ikpy_jax_f64: fail_steps=0/(3*150) warn_steps=0 t_p50=1.431ms
+[ikpy_f64] saved /workspace/xarm6_ik_benchmark/work/raw_ikpy_f64.npz (33 arrays)
+[ikpy_f64] traj ikpy_jax_f64: fail_steps=0/(3*150) warn_steps=0 t_p50=1.443ms
+[ikpy_f64] saved /workspace/xarm6_ik_benchmark/work/raw_ikpy_f64.npz (33 arrays)

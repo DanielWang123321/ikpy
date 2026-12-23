@@ -1,15 +1,30 @@
 {
   "label": "ikpy_f32",
   "methods": [
-    "ikpy_scipy"
+    "ikpy_scipy",
+    "ikpy_jax_f32",
+    "ikpy_ms10_numpy",
+    "ikpy_ms10_jax_f32",
+    "ikpy_branch20_scipy",
+    "ikpy_branch20_jax_f32"
   ],
   "init_times_s": {
     "ikpy_scipy": {
-      "first_ik_call_s_incl_compile": 0.003808992000017497
+      "first_ik_call_s_incl_compile": 0.003808992000017497,
+      "traj_first_step_s_incl_compile": 0.0008108829999855516
+    },
+    "ikpy_jax_f32": {
+      "first_ik_call_s_incl_compile": 0.7371399989999645,
+      "traj_first_step_s_incl_compile": 0.001638872000057745
     }
   },
   "notes": {
-    "ikpy_scipy": "backend=numpy（ikpy 5.0 公开 inverse_kinematics_frame，orientation_mode='all'），warn 统计 IKConvergenceWarning 次数"
+    "ikpy_scipy": "backend=numpy，闭环 last_q 自馈；策略：警告守护（触发 IKConvergenceWarning 即保持上一步指令）",
+    "ikpy_jax_f32": "backend=jax，闭环 last_q 自馈；策略：警告守护（触发 IKConvergenceWarning 即保持上一步指令）",
+    "ikpy_ms10_numpy": "ikpy 原生多起点公开 API（initial_position 传 10 个起点，backend=numpy，取残差最优解）",
+    "ikpy_ms10_jax_f32": "ikpy 原生多起点公开 API（initial_position 传 10 个起点，backend=jax，取残差最优解）",
+    "ikpy_branch20_scipy": "同一目标从相同 16 个起点求解并收集全部候选（backend=numpy），统一外部 FK 验证与 mod 2π 去重",
+    "ikpy_branch20_jax_f32": "同一目标从相同 16 个起点求解并收集全部候选（backend=jax），统一外部 FK 验证与 mod 2π 去重"
   },
   "env_threads": {
     "OMP_NUM_THREADS": "1",

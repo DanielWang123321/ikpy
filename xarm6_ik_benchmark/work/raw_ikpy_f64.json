@@ -1,0 +1,42 @@
+{
+  "label": "ikpy_f64",
+  "methods": [
+    "ikpy_jax_f64"
+  ],
+  "init_times_s": {
+    "ikpy_jax_f64": {
+      "first_ik_call_s_incl_compile": 0.6618856860000051,
+      "traj_first_step_s_incl_compile": 0.0016411960000368708
+    }
+  },
+  "notes": {
+    "ikpy_jax_f64": "backend=jax，闭环 last_q 自馈；策略：警告守护（触发 IKConvergenceWarning 即保持上一步指令）"
+  },
+  "env_threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "JAX_PLATFORMS": "cpu",
+    "JAX_ENABLE_X64": "1"
+  },
+  "model_setup_s": 0.0010499439999875904,
+  "jax_cache_aot_init_s": 0.5499986439999702,
+  "versions": {
+    "python": "3.12.15",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "jax": "0.12.2",
+    "ikpy": "5.0.0",
+    "jax_enable_x64": true,
+    "chain_len": 7,
+    "active_mask": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  }
+}
