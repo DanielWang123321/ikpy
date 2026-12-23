@@ -1,0 +1,80 @@
+{
+  "label": "genesis_engine_p32",
+  "methods": [
+    "gs32_default",
+    "gs32_seed1",
+    "gs32_seed1_tight",
+    "gs32_ms50_tight",
+    "gs32_default_guard",
+    "gs32_ms10_parallel_def",
+    "gs32_ms10_parallel_tight",
+    "gs32_branch_def",
+    "gs32_branch_tight",
+    "gs32_batch_default",
+    "gs32_batch_tight"
+  ],
+  "init_times_s": {
+    "gs32_default": {
+      "first_ik_call_s_incl_compile": 2.0520775139999614,
+      "traj_first_step_s_incl_compile": 0.0013147610000032728
+    },
+    "gs32_seed1": {
+      "first_ik_call_s_incl_compile": 0.0012397930000815904
+    },
+    "gs32_seed1_tight": {
+      "first_ik_call_s_incl_compile": 0.001772177000020747,
+      "traj_first_step_s_incl_compile": 0.002208143999951062
+    },
+    "gs32_ms50_tight": {
+      "first_ik_call_s_incl_compile": 0.0021593889999849125
+    },
+    "gs32_default_guard": {
+      "traj_first_step_s_incl_compile": 0.0020371070000919644
+    }
+  },
+  "notes": {
+    "gs32_default": "Genesis 默认 IK 参数，直接采信返回解（不检查误差）；闭环 last_q 自馈",
+    "gs32_seed1": "严格单起点（max_samples=1，其余 Genesis 默认参数）；warn 标志记录自报残差是否超过本次设定容差（评分全用外部参考 FK）",
+    "gs32_seed1_tight": "单起点收紧容差 IK，直接采信返回解；闭环 last_q 自馈",
+    "gs32_ms50_tight": "默认多采样重启预算 max_samples=50 + 收紧容差 pos_tol=1e-5m, rot_tol=1e-4rad；warn 标志记录自报残差是否超过本次设定容差（评分全用外部参考 FK）",
+    "gs32_default_guard": "复刻仓库 solve_link6_ik 守护策略：默认 IK + 位置残差>2mm 判失败并保持上一步（姿态残差不设限）；闭环 last_q 自馈",
+    "gs32_ms10_parallel_def": "10 个给定起点映射到 10 个并行环境同时求解（max_samples=1，默认步数/阻尼/容差）",
+    "gs32_ms10_parallel_tight": "10 个给定起点映射到 10 个并行环境同时求解（max_samples=1, iters=120, tol=1e-5m/1e-4rad）",
+    "gs32_branch_def": "16 个给定起点在 16 个并行环境求解（max_samples=1，默认步数/容差）",
+    "gs32_branch_tight": "16 个给定起点在 16 个并行环境求解（max_samples=1, iters=120, tol=1e-5m/1e-4rad）",
+    "gs32_batch_default": "批量多目标（各目标独立 seed）：Genesis 默认参数",
+    "gs32_batch_tight": "批量多目标（各目标独立 seed）：收紧容差 max_samples=10, iters=100, tol=1e-5m/1e-4rad, damping=1e-3"
+  },
+  "env_threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "JAX_PLATFORMS": null,
+    "JAX_ENABLE_X64": null
+  },
+  "model_setup_s": 115.57855130400003,
+  "versions": {
+    "python": "3.12.15",
+    "numpy": "2.5.5",
+    "torch": "2.16.0+cu132",
+    "genesis": "1.6.0",
+    "gs_device": "cpu",
+    "gs_tc_float": "torch.float32",
+    "precision": 32,
+    "torch_num_threads": 1,
+    "arm_dof_idx": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "link6_idx_local": 6,
+    "robot_n_qs": 6,
+    "robot_n_dofs": 6
+  },
+  "gs_vs_ref_fk_max_pos_err_m": 8.30024184107525e-08,
+  "gs_vs_ref_fk_max_rot_err_rad": 3.241026911786525e-07,
+  "batched_scene_n_envs64_setup_s": 1.0987906799999791
+}

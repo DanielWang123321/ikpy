@@ -1,0 +1,49 @@
+{
+  "label": "ufactory_pure_numpy",
+  "methods": [
+    "uf_single",
+    "uf_sdk",
+    "uf_approx",
+    "uf_ms10_seq",
+    "uf_branch20"
+  ],
+  "init_times_s": {
+    "uf_single": {
+      "first_ik_call_s_incl_compile": 0.0042597199999931945,
+      "traj_first_step_s_incl_compile": 0.0011625009999534086
+    },
+    "uf_sdk": {
+      "first_ik_call_s_incl_compile": 0.006651943000008487,
+      "traj_first_step_s_incl_compile": 0.0022035060000007434
+    },
+    "uf_approx": {
+      "traj_first_step_s_incl_compile": 0.003012776999980815
+    }
+  },
+  "notes": {
+    "uf_single": "闭环 solve_exact_ik 单种子，未收敛抛错后保持上一步指令",
+    "uf_sdk": "闭环 get_inverse_kinematics（带 4 种子 cold_start_fallback），code!=0 保持上一步",
+    "uf_approx": "solve_cartesian_step(allow_approx_motion=True, dt_s=0.01)：精确 IK 失败或进入奇异带时退到固件对齐 DLS；warned 计数表示 used_approx 步数",
+    "uf_ms10_seq": "相同 10 起点顺序执行 solve_exact_ik（cold_start_fallback=False），首个成功解胜出并提前退出（同起点集包装）",
+    "uf_branch20": "同一目标从相同随机起点分别跑单起点 solve_exact_ik，汇总候选后统一去重（自定义批量枚举）"
+  },
+  "env_threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "JAX_PLATFORMS": null,
+    "JAX_ENABLE_X64": null
+  },
+  "model_setup_s": 0.09359848199994758,
+  "versions": {
+    "python": "3.12.15",
+    "numpy": "2.5.5",
+    "uf_solvers_file": "/tmp/ufactory_genesis/ufactory/control/solvers.py"
+  },
+  "heavy_imports_loaded": {
+    "genesis": false,
+    "torch": false,
+    "mujoco": false,
+    "scipy": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "label": "batch_ikpy",
+  "methods": [
+    "ikpy_scipy_loop",
+    "ikpy_jax_loop",
+    "ikpy_jax_vmap_ext_lm"
+  ],
+  "notes": {
+    "ikpy_scipy_loop": "非批量原生接口：串行 for 循环调用 ikpy inverse_kinematics_frame（backend='numpy'）解 B 个独立目标",
+    "ikpy_jax_loop": "非批量原生接口：串行 for 循环调用 ikpy inverse_kinematics_frame（backend='jax'）解 B 个独立目标",
+    "ikpy_jax_vmap_ext_lm": "【非公开 API 的用户自定义扩展】直接调用 ikpy.jax_backend.lm_solve 并在外层 jax.vmap 对 B 个独立目标并行求解（参数与默认 LM 一致）"
+  },
+  "init_times_s": {
+    "ikpy_scipy_loop": {
+      "first_batch_call_s": 0.02896272900011354
+    },
+    "ikpy_jax_loop": {
+      "first_batch_call_s": 1.5516193700000258
+    },
+    "ikpy_jax_vmap_ext_lm": {
+      "first_batch_call_s": 1.5689778529999785
+    }
+  },
+  "versions": {
+    "python": "3.12.15",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "jax": "0.12.2",
+    "ikpy": "5.0.0",
+    "jax_enable_x64": false
+  },
+  "env_threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  }
+}

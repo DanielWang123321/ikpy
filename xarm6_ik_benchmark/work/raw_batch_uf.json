@@ -1,0 +1,24 @@
+{
+  "label": "batch_uf",
+  "methods": [
+    "uf_single_loop"
+  ],
+  "notes": {
+    "uf_single_loop": "非批量原生接口：串行 for 循环调用 solve_exact_ik（单种子）解 B 个独立目标"
+  },
+  "init_times_s": {
+    "uf_single_loop": {
+      "first_batch_call_s": 0.05560196500005077
+    }
+  },
+  "versions": {
+    "python": "3.12.15",
+    "numpy": "2.5.5",
+    "uf_file": "/tmp/ufactory_genesis/ufactory/__init__.py"
+  },
+  "env_threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  }
+}

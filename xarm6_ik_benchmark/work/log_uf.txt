@@ -1,0 +1,23 @@
+[uf_pure] model setup 0.094s
+[ufactory_pure_numpy] uf_single @ near_0p15: ret=299/300 t_p50=5.344ms max=142.1ms
+[ufactory_pure_numpy] uf_single @ medium_0p6: ret=192/200 t_p50=9.914ms max=153.6ms
+[ufactory_pure_numpy] uf_single @ cold_home: ret=270/300 t_p50=30.433ms max=144.0ms
+[ufactory_pure_numpy] uf_single @ near_limits: ret=62/150 t_p50=76.907ms max=168.0ms
+[ufactory_pure_numpy] uf_single @ out_of_reach: ret=0/80 t_p50=97.047ms max=146.3ms
+[ufactory_pure_numpy] uf_single @ singular_near: ret=85/120 t_p50=11.322ms max=188.6ms
+[ufactory_pure_numpy] uf_single @ default_zero: ret=123/150 p50=35.059ms
+[ufactory_pure_numpy] saved raw_ufactory_pure.npz (28 arrays)
+[ufactory_pure_numpy] uf_sdk @ near_0p15: ret=300/300 t_p50=5.226ms max=91.6ms
+[ufactory_pure_numpy] uf_sdk @ medium_0p6: ret=200/200 t_p50=8.569ms max=237.2ms
+[ufactory_pure_numpy] uf_sdk @ cold_home: ret=289/300 t_p50=31.791ms max=583.4ms
+[ufactory_pure_numpy] uf_sdk @ near_limits: ret=140/150 t_p50=98.950ms max=578.2ms
+[ufactory_pure_numpy] uf_sdk @ out_of_reach: ret=0/80 t_p50=450.752ms max=640.0ms
+[ufactory_pure_numpy] uf_sdk @ singular_near: ret=103/120 t_p50=10.361ms max=606.5ms
+[ufactory_pure_numpy] uf_sdk @ default_zero: ret=145/150 p50=34.685ms
+[ufactory_pure_numpy] saved raw_ufactory_pure.npz (56 arrays)
+[ufactory_pure_numpy] traj uf_single: fail=9/450 warn=9 p50=4.196ms
+[ufactory_pure_numpy] traj uf_sdk: fail=9/450 warn=0 p50=4.047ms
+[ufactory_pure_numpy] traj uf_approx: fail=0/450 warn=122 p50=4.464ms
+[ufactory_pure_numpy] saved raw_ufactory_pure.npz (68 arrays)
+[ufactory_pure_numpy] saved raw_ufactory_pure.npz (71 arrays)
+[ufactory_pure_numpy] saved raw_ufactory_pure.npz (73 arrays)

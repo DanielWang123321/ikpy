@@ -1,0 +1,9 @@
+method,starts_per_target,targets,distinct_branches_repo_tol_mean,distinct_branches_repo_tol_max,distinct_branches_strict_mean,found_ge_2_branches_repo_pct,pool_t_mean_ms,branches_per_second
+gs32_branch_def,16,20,2.45,6.0,0.65,75.0,1.419409,1726.071046
+gs32_branch_tight,16,20,2.6,6.0,2.6,75.0,3.148233,825.859989
+gs64_branch_def,16,20,2.45,6.0,0.7,75.0,1.525315,1606.225757
+gs64_branch_tight,16,20,2.6,6.0,2.6,75.0,3.648982,712.527533
+ikpy_branch20_jax_f32,16,20,2.65,6.0,2.65,70.0,44.000094,60.227144
+ikpy_branch20_jax_f64,16,20,2.65,6.0,2.65,70.0,55.056832,48.132083
+ikpy_branch20_scipy,16,20,3.0,6.0,3.0,80.0,322.055052,9.315178
+uf_branch20,16,20,2.9,6.0,2.9,80.0,1346.873404,2.153135
