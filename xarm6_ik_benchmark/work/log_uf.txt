@@ -1,0 +1,4 @@
+[uf_pure] model setup done in 0.054s
+[ufactory_pure_numpy] uf_single @ near_0p15: ret=299/300 t_p50=1.553ms t_max=34.5ms
+[ufactory_pure_numpy] uf_single @ medium_0p6: ret=192/200 t_p50=2.684ms t_max=35.3ms
+[ufactory_pure_numpy] uf_single @ cold_home: ret=270/300 t_p50=9.715ms t_max=48.4ms
